@@ -204,7 +204,7 @@ const LABEL={home:'Home','about-me':'About',works:'Work','contact-me':'Contact',
 const inV=(s,r)=>[...r.querySelectorAll(s)];
 let cur='home',swapping=false,pvx=0,pvy=0,curH='';
 const nameOf=()=>{const h=location.hash.slice(1);return /^case-[1-5]$/.test(h)?'case':(h!=='case'&&VIEWS[h]?h:'home')};
-function hsMeasure(){$$('.hs').forEach(h=>{if(!h.offsetParent)return;const tr=h.querySelector('.hs-track');h._max=Math.max(0,tr.scrollWidth-innerWidth+innerWidth*.05);h.style.height=(innerHeight+h._max)+'px'})}
+function hsMeasure(){$$('.hs').forEach(h=>{if(!h.offsetParent)return;const tr=h.querySelector('.hs-track');if(!tr)return;h._max=Math.max(0,tr.scrollWidth-innerWidth+innerWidth*.05);h.style.height=(innerHeight+h._max)+'px'})}
 addEventListener('resize',hsMeasure);addEventListener('load',hsMeasure);
 function apply(n,hash){
   const old=VIEWS[cur];old.classList.remove('on');inV('.in',old).forEach(e=>e.classList.remove('in'));

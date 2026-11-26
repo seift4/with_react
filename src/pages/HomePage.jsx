@@ -5,8 +5,8 @@ import Logo from '../components/layout/Logo'
 
 // ---- Text you may want to edit on the home page ---------------------
 const WORK_INTRO = 'Product design for a healthcare AI startup, a B2B marketplace and a luxury resale app, plus a hackathon brand and the things I code for fun. Use the filters above to see them by role.'
-const BIO_LEFT = 'I did my undergrad in computer science, then a master’s in design, which is where design took over. I’m still comfortable in a codebase. At work I design in Figma and build parts of the front end myself, so engineers work from components that match what’s in code.'
-const BIO_RIGHT = 'When I’m not working, I’m reading books, sketching, taking photography, or learning something new.'
+const BIO_LEFT = 'I study Computer Science at Cairo University, where I combine my passion for design and development. I work with modern technologies to design and build websites, turning ideas into real digital experiences while staying hands-on with the code.'
+const BIO_RIGHT = 'When I’m not coding, I’m exploring new technologies, improving my skills, working on creative projects, or learning something new.'
 const countFor = (key) => (key === 'all' ? PROJECTS.length : PROJECTS.filter((p) => p.tags.includes(key)).length)
 
 /**

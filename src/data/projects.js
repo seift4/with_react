@@ -23,137 +23,175 @@ export const STEPS = [
 ]
 
 export const PROJECTS = [
-  {
-    id: 1,
-    title: ['Mavero', 'Agency'],
-    status: 'In progress',
-    tags: ['product', 'brand'],
-    area: 'Healthcare AI',
-    year: '2026',
-    colors: ['#cfd8ee', '#e0d9ee'],
-    cover: '/p-1.jpeg',
-    website: 'https://maveroagency.com',
-    // ---- home page card ----
-    cardRole: 'Product designer · Healthcare AI, Series A startup',
-    cardDesc: 'A voice-first dashboard that helps care teams run patient follow-up calls with less manual work.',
-    result: '',
-    cta: 'View case study',
-    // ---- case-study page ----
-    role: 'Web developer',
-    team: '1 designers, 2 engineers',
-    platform: 'Website',
-    summary: 'A voice-first dashboard that helps care teams run patient follow-up calls with less manual work.',
-    overview: 'We replaced five disconnected tools with one calm workspace, so care teams can see who needs a call, run it and hand off the result without retyping anything.',
-    // Project images for the gallery
-    images: [
-      { label: 'Dashboard Overview', src: '/P-1-1.png', colors: ['#cfd8ee', '#e0d9ee'] },
-      { label: 'Call Interface', src: '/P-1-2.png', colors: ['#e0d9ee', '#c5d3ee'] },
-      { label: 'Mobile View', src: '/P-1-3.png', colors: ['#c5d3ee', '#cfd8ee'] },
-      { label: 'Settings Panel', src: '/P-1-4.png', colors: ['#cfd8ee', '#d2cbd3'] },
-    ],
-  },
-  {
-    id: 2,
-    title: ['Project', 'Two'],
-    status: 'Shipped',
-    tags: ['product', 'brand'],
-    area: 'B2B marketplace',
-    year: '2025',
-    colors: ['#d6cfc4', '#c4b8a6'],
-    cover: '/p-2.jpeg',
-    website: 'https://projecttwo.example.com',
-    cardRole: 'Founding product designer · B2B marketplace',
-    cardDesc: 'A marketplace that matches brands with manufacturers starting from a sketch or a photo.',
-    result: '',
-    cta: 'View case study',
-    role: 'Founding Product Designer',
-    team: 'Founders, 4 engineers',
-    platform: 'Web',
-    summary: 'A marketplace that matches brands with manufacturers starting from a sketch or a photo.',
-    overview: 'Sourcing a product used to take weeks of emails. We turned it into a guided request that manufacturers can quote in minutes.',
-    images: [
-      { label: 'Marketplace Home', src: '/P-2-1.png', colors: ['#d6cfc4', '#c4b8a6'] },
-      { label: 'Brief Builder', src: '/P-2-2.png', colors: ['#c4b8a6', '#b8a096'] },
-      { label: 'Manufacturer View', src: '/P-2-3.png', colors: ['#b8a096', '#d6cfc4'] },
-      { label: 'Mobile App', src: '/P-2-4.png', colors: ['#d6cfc4', '#e8e0d8'] },
-    ],
-  },
-  {
-    id: 3,
-    title: ['Project', 'Three'],
-    status: 'Shipped',
-    tags: ['ux', 'brand'],
-    area: 'Luxury resale app',
-    year: '2024',
-    colors: ['#d2cbd3', '#b9aebb'],
-    cover: '/p-3.jpeg',
-    website: 'https://projectthree.example.com',
-    cardRole: 'Product designer · Luxury resale app',
-    cardDesc: 'A luxury resale app where listing an item feels as good as buying one.',
-    result: '',
-    cta: 'View case study',
-    role: 'Product Designer',
-    team: '3 designers, 5 engineers',
-    platform: 'iOS and Android',
-    summary: 'A luxury resale app where listing an item feels as good as buying one.',
-    overview: 'We rebuilt listing, authentication and checkout around one idea: make every step feel as careful as the product itself.',
-    images: [
-      { label: 'Listing Flow', src: '/P-3-1.png', colors: ['#d2cbd3', '#b9aebb'] },
-      { label: 'Authentication', src: '/P-3-2.png', colors: ['#b9aebb', '#a396b3'] },
-      { label: 'Checkout', src: '/P-3-3.png', colors: ['#a396b3', '#d2cbd3'] },
-      { label: 'Profile', src: '/P-3-4.png', colors: ['#d2cbd3', '#dfd8df'] },
-    ],
-  },
-  {
-    id: 4,
-    title: ['Project', 'Four'],
-    status: 'Hackathon',
-    tags: ['brand'],
-    area: 'Hackathon brand',
-    year: '2024',
-    colors: ['#c9d1cb', '#a3b3a8'],
-    cover: '/p-4.jpeg',
-    website: 'https://projectfour.example.com',
-    cardRole: 'Brand designer · Hackathon',
-    cardDesc: 'A full brand and prototype built in a single weekend hackathon.',
-    result: '',
-    cta: 'View case study',
-    role: 'Brand and Product Designer',
-    team: 'Team of 4',
-    platform: 'Brand and web',
-    summary: 'A full brand and prototype built in a single weekend hackathon.',
-    overview: 'In 48 hours we named the product, designed the identity and shipped a working demo that the judges could actually use.',
-    images: [
-      { label: 'Brand Identity', src: '/P-4-1.png', colors: ['#c9d1cb', '#a3b3a8'] },
-      { label: 'Landing Page', src: '/P-4-2.png', colors: ['#a3b3a8', '#8ba894'] },
-      { label: 'Mobile Prototype', src: '/P-4-3.png', colors: ['#8ba894', '#c9d1cb'] },
-      { label: 'Style Guide', src: '/P-4-4.png', colors: ['#c9d1cb', '#d6e0db'] },
-    ],
-  },
-  {
-    id: 5,
-    title: ['Project', 'Five'],
-    status: 'Side project',
-    tags: ['eng'],
-    area: 'Side project',
-    year: '2023',
-    colors: ['#cfcfcb', '#9a9a96'],
-    cover: '/p-5.jpeg',
-    website: 'https://projectfive.example.com',
-    cardRole: 'Design engineer · Side project',
-    cardDesc: 'A small tool I designed and coded for fun, built to explore motion and interaction.',
-    result: '',
-    cta: 'View project',
-    role: 'Design Engineer',
-    team: 'Solo',
-    platform: 'Web',
-    summary: 'A small tool I designed and coded for fun, built to explore motion and interaction.',
-    overview: 'No client, no deadline. Just a question about how interfaces should feel, explored in code until it felt right.',
-    images: [
-      { label: 'Main Interface', src: '/P-5-1.png', colors: ['#cfcfcb', '#9a9a96'] },
-      { label: 'Interaction Detail', src: '/P-5-2.png', colors: ['#9a9a96', '#858580'] },
-      { label: 'Code View', src: '/P-5-3.png', colors: ['#858580', '#cfcfcb'] },
-      { label: 'Mobile', src: '/B54.png', colors: ['#cfcfcb', '#dcdcd7'] },
-    ],
-  },
+
+{
+  id: 1,
+  title: ['Mavero', 'Agency'],
+  status: 'shipped',
+  tags: ['website', 'development', 'brand'],
+  area: 'Creative Agency',
+  year: '2026',
+  colors: ['#cfd8ee', '#e0d9ee'],
+  cover: '/p-1.jpeg',
+  website: 'https://maveroagency.com',
+
+  // ---- home page card ----
+  cardRole: 'Front-End Developer · Agency Website',
+  cardDesc: 'A modern digital presence for a creative agency, showcasing its services, brand identity, and portfolio.',
+  result: ' developed the official Mavero Agency website.',
+  cta: 'View case study',
+
+  // ---- case-study page ----
+  role: 'Front-End Developer',
+  team: 'Mavero Creative Team',
+  platform: 'Website',
+
+  summary: 'A complete agency website built to showcase Mavero’s creative services, brand identity, and selected projects.',
+
+  overview: 'I developed Mavero Agency’s official website, transforming its creative direction into a modern digital experience. The website presents the agency’s identity, services, and portfolio through a responsive layout and carefully crafted interactions.',
+
+  // Project images for the gallery
+  images: [
+    { label: 'Homepage', src: '/P-1-1.PNG', colors: ['#cfd8ee', '#e0d9ee'] },
+    { label: 'About Section', src: '/P-1-2.png', colors: ['#e0d9ee', '#c5d3ee'] },
+    { label: 'Services Section', src: '/P-1-3.png', colors: ['#c5d3ee', '#cfd8ee'] },
+    { label: 'Projects Section', src: '/P-1-4.png', colors: ['#cfd8ee', '#d2cbd3'] },
+  ],
+},
+
+{
+  id: 2,
+  title: ['Boukak', ''],
+  status: 'Shipped',
+  tags: ['website', 'saas', 'development'],
+  area: 'Customer Loyalty Platform',
+  year: '2026',
+  colors: ['#d6cfc4', '#c4b8a6'],
+  cover: '/p-2.jpeg',
+  website: 'https://boukak-s.vercel.app',
+
+  // ---- home page card ----
+  cardRole: 'Front-End Developer · SaaS Platform',
+  cardDesc: 'A modern digital loyalty platform helping businesses manage rewards, customer engagement, and loyalty programs.',
+  result: 'Developed a complete bilingual website with 12 pages.',
+  cta: 'View case study',
+
+  // ---- case-study page ----
+  role: 'Front-End Developer',
+  team: 'Client Project',
+  platform: 'Website',
+
+  summary: 'A modern website presenting a complete customer loyalty solution, helping businesses build stronger customer relationships.',
+
+  overview: 'I developed a complete website for Boukak, showcasing its digital loyalty cards, rewards systems, analytics, and smart notifications. The project includes 12 pages, Arabic and English support, and light and dark themes, delivering a responsive and seamless user experience.',
+
+  images: [
+    { label: 'Homepage', src: '/P-2-1.png', colors: ['#d6cfc4', '#c4b8a6'] },
+    { label: 'Platform Features', src: '/P-2-2.png', colors: ['#c4b8a6', '#b8a096'] },
+    { label: 'Loyalty System', src: '/P-2-3.png', colors: ['#b8a096', '#d6cfc4'] },
+    { label: 'Mobile Experience', src: '/P-2-4.png', colors: ['#d6cfc4', '#e8e0d8'] },
+  ],
+},
+
+{
+  id: 3,
+  title: ['Art of', 'Art Direction'],
+  status: 'Shipped',
+  tags: ['website', 'education', 'development'],
+  area: 'Online Learning Platform',
+  year: '2026',
+  colors: ['#d2cbd3', '#b9aebb'],
+  cover: '/p-3.jpeg',
+  website: 'https://artofartdirection.com',
+
+  // ---- home page card ----
+  cardRole: 'Front-End Developer · Educational Website',
+  cardDesc: 'An educational platform designed to present creative courses and help designers develop their art direction skills.',
+  result: 'Developed a professional online course website.',
+  cta: 'View case study',
+
+  // ---- case-study page ----
+  role: 'Front-End Developer',
+  team: 'Client Project',
+  platform: 'Web',
+
+  summary: 'An online learning platform presenting professional art direction courses, creative processes, and educational resources.',
+
+  overview: 'I developed a modern educational website for Art of Art Direction, transforming its creative identity into a complete digital learning experience. The website showcases courses, learning sections, instructor information, and educational content through a structured and responsive interface.',
+
+  images: [
+    { label: 'Homepage', src: '/P-3-1.png', colors: ['#d2cbd3', '#b9aebb'] },
+    { label: 'Course Sections', src: '/P-3-2.png', colors: ['#b9aebb', '#a396b3'] },
+    { label: 'Learning Experience', src: '/P-3-3.png', colors: ['#a396b3', '#d2cbd3'] },
+    { label: 'Course Details', src: '/P-3-4.png', colors: ['#d2cbd3', '#dfd8df'] },
+  ],
+},
+
+{
+  id: 4,
+  title: ['Carmel', 'Beauty'],
+  status: 'Shipped',
+  tags: ['ecommerce', 'shopify', 'development'],
+  area: 'Beauty E-commerce',
+  year: '2026',
+  colors: ['#c9d1cb', '#a3b3a8'],
+  cover: '/p-4.jpeg',
+  website: 'https://carmel.beauty/',
+
+  // ---- home page card ----
+  cardRole: 'Web Developer · Shopify Store',
+  cardDesc: 'A modern beauty e-commerce store featuring premium skincare, makeup, and beauty products from global brands.',
+  result: 'Developed and customized an online beauty store.',
+  cta: 'View case study',
+
+  // ---- case-study page ----
+  role: 'Web Developer',
+  team: 'Client Project',
+  platform: 'Shopify E-commerce',
+
+  summary: 'A complete online beauty store offering carefully selected skincare, makeup, haircare, and beauty essentials.',
+
+  overview: 'I worked on developing and customizing Carmel Beauty’s online store, creating a modern shopping experience that highlights premium beauty products and global brands. The website features organized product collections, shopping functionality, bilingual support, and a responsive design.',
+
+  images: [
+    { label: 'Store Homepage', src: '/P-4-1.png', colors: ['#c9d1cb', '#a3b3a8'] },
+    { label: 'Product Collections', src: '/P-4-2.png', colors: ['#a3b3a8', '#8ba894'] },
+    { label: 'Product Details', src: '/P-4-3.png', colors: ['#8ba894', '#c9d1cb'] },
+    { label: 'Mobile Store', src: '/P-4-4.png', colors: ['#c9d1cb', '#d6e0db'] },
+  ],
+},
+
+{
+  id: 5,
+  title: ['Local', 'Bazar'],
+  status: 'Shipped',
+  tags: ['ecommerce', 'shopify', 'development'],
+  area: 'Online Marketplace',
+  year: '2026',
+  colors: ['#cfcfcb', '#9a9a96'],
+  cover: '/p-5.jpeg',
+  website: 'https://localbazar.qa/',
+
+  // ---- home page card ----
+  cardRole: 'Web Developer · E-commerce Platform',
+  cardDesc: 'An online marketplace connecting customers with local and regional brands through a seamless shopping experience.',
+  result: 'Developed an online shopping experience for the Qatari market.',
+  cta: 'View case study',
+
+  // ---- case-study page ----
+  role: 'Web Developer',
+  team: 'Client Project',
+  platform: 'Shopify E-commerce',
+
+  summary: 'An online marketplace showcasing Qatari and regional brands across fashion, beauty, accessories, and lifestyle products.',
+
+  overview: 'I worked on developing and customizing Local Bazar, an e-commerce platform designed to connect customers with local brands and products. The website features organized product categories, brand collections, product browsing, shopping functionality, and a responsive interface tailored to the Qatari market.',
+
+  images: [
+    { label: 'Marketplace Homepage', src: '/P-5-1.png', colors: ['#cfcfcb', '#9a9a96'] },
+    { label: 'Product Collections', src: '/P-5-2.png', colors: ['#9a9a96', '#858580'] },
+    { label: 'Product Details', src: '/P-5-3.png', colors: ['#858580', '#cfcfcb'] },
+    { label: 'Mobile Experience', src: '/B54.png', colors: ['#cfcfcb', '#dcdcd7'] },
+  ],
+}
 ]
