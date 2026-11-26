@@ -334,6 +334,11 @@ nav{gap:18px;flex-wrap:wrap;justify-content:flex-end}.bar{grid-template-columns:
 .cgal .cfr{height:56vh}.cgal .cfr:first-child{grid-column:1/-1;height:70vh}
 .cback{padding:0 5vw 10vh;position:relative;z-index:1}
 
+/* Large project image above gallery on case-study page */
+.large-project-image{padding:0 5vw 4vh}
+.large-project-image .cfr-cover{height:auto;min-height:55vh;max-height:70vh;clip-path:none}
+.large-project-image .cim{position:relative;inset:auto}
+
 /* ===== CASE STUDY NAVIGATION ===== */
 .cnav{display:flex;justify-content:space-between;align-items:center;padding:4vh 5vw;border-top:1px solid var(--line)}
 .cnav .nav-back{font-size:12px;letter-spacing:.14em;padding:12px 20px}

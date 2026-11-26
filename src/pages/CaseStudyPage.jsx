@@ -41,24 +41,26 @@ function CaseContent({ p }) {
   const next = PROJECTS[p.id % PROJECTS.length] // the project after this one (wraps around)
   return (
     <>
-      {/* Navigation at top */}
-      <CaseNavigation p={p} />
-
       {/* 1. Title, summary */}
       <PageHero short label={`Case study 0${p.id} · ${p.year}`} first={p.title[0]} second={p.title[1]} lead={p.summary} />
 
-      {/* 2. Quick facts */}
+      {/* Navigation buttons under title */}
+      <CaseNavigation p={p} />
+
+      {/* 2. Large Project Image */}
+      <div className="large-project-image">
+        <div className="cimg cimg-cover">
+          <ImageFrame className="cfr-cover" label="Project cover" src={p.cover} colors={p.colors} />
+        </div>
+      </div>
+
+      {/* 3. Quick facts */}
       <section className="cmeta">
         <div className="rv"><small>Role</small>{p.role}</div>
         <div className="rv" style={{ '--d': '.1s' }}><small>Team</small>{p.team}</div>
         <div className="rv" style={{ '--d': '.2s' }}><small>Platform</small>{p.platform}</div>
         <div className="rv" style={{ '--d': '.3s' }}><small>Status</small>{p.status}</div>
       </section>
-
-      {/* 3. Hero image (cover) */}
-      <div className="cimg cimg-cover">
-        <ImageFrame className="cfr-cover" label="Project cover" src={p.cover} colors={p.colors} />
-      </div>
 
       {/* 4. Overview (grey → black while scrolling) */}
       <section className="ssec">
@@ -68,9 +70,6 @@ function CaseContent({ p }) {
 
       {/* 5. Project Gallery - multiple screens */}
       {p.images && p.images.length > 0 && <ProjectGallery images={p.images} colors={p.colors} />}
-
-      {/* Navigation at bottom */}
-      <CaseNavigation p={p} />
 
       {/* Next project link */}
       <NextLink to={`#case-${next.id}`} label="Next project" title={`${next.title.join(' ')} →`} />

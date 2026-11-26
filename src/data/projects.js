@@ -153,7 +153,7 @@ export const PROJECTS = [
       { label: 'Main Interface', src: '/P-5-1.png', colors: ['#cfcfcb', '#9a9a96'] },
       { label: 'Interaction Detail', src: '/P-5-2.png', colors: ['#9a9a96', '#858580'] },
       { label: 'Code View', src: '/P-5-3.png', colors: ['#858580', '#cfcfcb'] },
-      { label: 'Mobile', src: '/P-5-4.png', colors: ['#cfcfcb', '#dcdcd7'] },
+      { label: 'Mobile', src: '/B54.png', colors: ['#cfcfcb', '#dcdcd7'] },
     ],
   },
 ]
