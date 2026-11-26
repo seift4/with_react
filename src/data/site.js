@@ -1,0 +1,26 @@
+// =====================================================================
+//  SITE DETAILS  –  edit your personal info here (used all over the site)
+// =====================================================================
+export const SITE = {
+  firstName: 'Seif',
+  lastName: 'Tarek',
+  name: 'Seif Tarek',          // loader screen, browser tab title
+  role: 'web developer',
+  company: 'Mavero',          // "Right now I'm building AI products at ..."
+  city: 'Cairo',
+  email: 'seift4685@gmail.com',    // shown on Contact + used by the "Copy" buttons
+  linkedin: 'linkedin.com/in/SeifTarek', // shown on Contact page
+  linkedinUrl: '#',            // put your real LinkedIn URL here
+  timeZone: 'egypt/cairo',// live clock on the Contact page
+  timeLabel: 'EET',
+  year: '2026',                // © year in the footer
+}
+
+// Hero headline (the two big words on the home page)
+export const HERO = { line1: 'Web', line2: 'Developer' }
+
+// Grey → black scrolling statement on the home page
+export const STATEMENT = `I build complete websites from design to launch, turning ideas into modern, responsive, and fully functional digital experiences with great attention to detail. ${SITE.company}.`
+
+// Words that scroll across the home-page marquee strip
+export const MARQUEE_TEXT = 'web development •  ui/ux design • Frontend development • problem solving •'
