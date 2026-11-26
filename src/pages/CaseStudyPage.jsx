@@ -29,7 +29,7 @@ function ProjectGallery({ images, colors }) {
       <div className="label rv" style={{ marginBottom: '4vh' }}>Project screens</div>
       <HorizontalGallery>
         {images.map((img, i) => (
-          <PhotoCard key={img.label} n={`0${i + 1}`} label={img.label} colors={img.colors || colors} />
+          <PhotoCard key={img.label} n={`0${i + 1}`} label={img.label} src={img.src} colors={img.colors || colors} />
         ))}
       </HorizontalGallery>
     </section>

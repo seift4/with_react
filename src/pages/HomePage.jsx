@@ -79,7 +79,7 @@ export default function HomePage() {
                   <small>0{p.id}</small>{p.title.join(' ')}
                   {p.status === 'In progress' && <> <span className="tag">In progress</span></>}
                 </h3>
-                <div className="shot">Project image</div>
+                <div className="shot" style={{ backgroundImage: `url(${p.cover})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
                 <div className="meta">{p.cardRole}</div>
                 <div className="row">
                   <p>{p.cardDesc}</p>
