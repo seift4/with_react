@@ -10,7 +10,9 @@ export const SITE = {
   city: 'Cairo',
   email: 'seift4685@gmail.com',    // shown on Contact + used by the "Copy" buttons
   linkedin: 'linkedin.com/in/SeifTarek', // shown on Contact page
-  linkedinUrl: '#',            // put your real LinkedIn URL here
+  linkedinUrl: '#https://www.linkedin.com/in/seiftarekismail/',            // put your real LinkedIn URL here
+  whatsapp: 'whatsapp.com/in/SeifTarek', // shown on Contact page
+  whatsappUrl: '#https://wa.me/1234567890',            // put your real WhatsApp URL here
   timeZone: 'egypt/cairo',// live clock on the Contact page
   timeLabel: 'EET',
   year: '2026',                // © year in the footer

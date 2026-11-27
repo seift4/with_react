@@ -2,7 +2,7 @@ import { SITE } from '../data/site'
 import PageHero from '../components/ui/PageHero'
 import NextLink from '../components/ui/NextLink'
 
-const TOPICS = ['Product design', 'Research', 'Collaboration', 'Just hi'] // selectable chips above the form
+const TOPICS = ['Building websites', 'Research', 'Collaboration', 'Just hi'] // selectable chips above the form
 
 /** One floating-label input (label moves up when you type). */
 function Field({ id, label, type, textarea }) {
@@ -34,6 +34,7 @@ export default function ContactPage() {
             <div><dt className="label">Local time</dt><dd id="clock">--:--:--</dd></div>
             <div><dt className="label">Email</dt><dd>{SITE.email} <button className="pill cp" style={{ padding: '8px 16px', marginLeft: '12px' }}>Copy</button></dd></div>
             <div><dt className="label">LinkedIn</dt><dd><a href={SITE.linkedinUrl}>{SITE.linkedin} ↗</a></dd></div>
+            <div><dt className="label">WhatsApp</dt><dd><a href={SITE.whatsappUrl}>{SITE.whatsapp} ↗</a></dd></div>
             <div><dt className="label">Location</dt><dd>{SITE.city}</dd></div>
           </dl>
         </div>
