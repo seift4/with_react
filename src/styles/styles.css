@@ -217,7 +217,7 @@ nav a:hover:after{transform:scaleX(1);transform-origin:0 0}
    ==================================================================== */
 .view{display:none}.view.on{display:block}
 .statement .stick{align-content:center}.stick .pill{margin-top:40px}
-header.site{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:flex-start;padding:26px 5vw;mix-blend-mode:difference;color:#fff;transform:translateY(-130%);transition:transform .6s cubic-bezier(.7,0,.2,1);pointer-events:none}
+header.site{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:flex-start;padding:26px 5vw;mix-blend-mode:difference;color:#fff;background:var(--bg);transform:translateY(-130%);transition:transform .6s cubic-bezier(.7,0,.2,1);pointer-events:none}
 header.site>*{pointer-events:auto}header.site .brand{font-size:20px}header.site nav{display:flex;gap:36px}
 header.site .mot{color:#fff}header.site .mot i{border-color:#fff}header.site .mot i:after{background:#fff}header.site nav a:after{background:#fff}
 body.inner header.site{transform:none}body.inner.hdn header.site{transform:translateY(-130%)}
@@ -249,9 +249,9 @@ body.inner header.site{transform:none}body.inner.hdn header.site{transform:trans
 .mrow span{padding-right:.6em}.skills:hover .mrow{animation-play-state:paused}
 @keyframes mr{to{transform:translateX(-50%)}}
 .hs{position:relative;padding:0}.hs-in{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:5vh;padding-left:5vw}
-.hs-track{display:flex;gap:3vw;will-change:transform;justify-content:flex-start;overflow:hidden;min-width:100%}
-.pc{flex:0 0 min(34vw,460px);aspect-ratio:4/5;border-radius:6px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:24px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#141414;transition:transform .6s cubic-bezier(.2,.7,.1,1),border-radius .6s}
-.pc:nth-child(odd){margin-top:5vh}.pc:nth-child(even){margin-top:-2vh}.pc:hover{transform:rotate(-2deg) scale(1.03);border-radius:22px}
+.hs-track{display:flex;gap:3vw;will-change:transform;width:max-content;padding-right:5vw}
+.pc{flex:0 0 clamp(220px,26vw,380px);height:87vh;border-radius:14px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:24px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#141414;transition:transform .6s cubic-bezier(.2,.7,.1,1),border-radius .6s}
+.pc:hover{transform:rotate(-2deg) scale(1.03);border-radius:22px}
 .pc b{position:absolute;top:18px;left:24px;font-weight:300;font-size:64px;letter-spacing:0}
 .next{display:block;padding:18vh 5vw 10vh;border-top:1px solid var(--line);position:relative;z-index:1;overflow:hidden}
 .next .big2{display:block;font-size:clamp(60px,14vw,230px);text-transform:uppercase;font-weight:300;line-height:1;transition:letter-spacing .7s cubic-bezier(.2,.7,.1,1),transform .7s}

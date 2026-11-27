@@ -18,8 +18,8 @@ export default function initEngine(){
 //  To change colours edit the CSS variables at the top of styles/styles.css.
 // ====================================================================
 const root=document.documentElement;
-// Force light mode on initial load
-if(!root.hasAttribute('data-theme')) root.setAttribute('data-theme','light');
+// Force dark mode on initial load
+if(!root.hasAttribute('data-theme')) root.setAttribute('data-theme','dark');
 
 document.getElementById('theme').onclick=()=>{
   const dark=getComputedStyle(root).getPropertyValue('--bg').trim()==='#141414';
@@ -191,6 +191,7 @@ function renderCase(i){
   inV('.big',V).forEach(split);                          // split headline into letters
   inV('.scrub',V).forEach(el=>{el.innerHTML=el.textContent.trim().split(/\s+/).map(w=>'<span class="w">'+w+'</span>').join(' ');el._w=[...el.children]});
   inV('.big,.rv',V).forEach(e=>io.observe(e));           // reveal-on-scroll
+  setTimeout(()=>{$$('.hs').forEach(h=>{if(!h.offsetParent)return;const tr=h.querySelector('.hs-track');if(tr){h._max=Math.max(0,tr.scrollWidth-innerWidth+innerWidth*.05);h.style.height=(innerHeight+h._max)+'px'}})},0)
 }
 const VIEWS={home:$('#v-home'),'about-me':$('#v-about'),works:$('#v-works'),'contact-me':$('#v-contact'),'case':$('#v-case')};
 

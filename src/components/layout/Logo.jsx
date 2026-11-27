@@ -7,9 +7,9 @@
 export default function Logo({ className = '', variant = '' }) {
   const v = variant === 'blend' ? ' logo-blend' : ''
   return (
-    <span className={`logo${v}${className ? ' ' + className : ''}`} aria-label="Seif Tarek" role="img">
+    <a href="#home" className={`logo${v}${className ? ' ' + className : ''}`} aria-label="Seif Tarek" role="img" style={{ textDecoration: 'none', color: 'inherit', display: 'inline-flex' }}>
       <img className="logo-b" src="/Black.png" alt="" />
       <img className="logo-w" src="/White.png" alt="" />
-    </span>
+    </a>
   )
 }

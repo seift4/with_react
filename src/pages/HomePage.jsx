@@ -43,7 +43,6 @@ export default function HomePage() {
       <section className="statement" id="intro">
         <div className="stick">
           <p id="stmt">{STATEMENT}</p>
-          <Pill href="#about-me">More about me →</Pill>
           <div className="sline"><i></i></div>
         </div>
       </section>
