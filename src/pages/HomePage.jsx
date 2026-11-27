@@ -112,8 +112,8 @@ export default function HomePage() {
           <p className="l">{BIO_LEFT}</p>
           <div className="r">
             <p>{BIO_RIGHT}</p>
-            <Pill href={`mailto:${SITE.email}`}>Email ↗</Pill>
-            <Pill href={SITE.linkedinUrl}>LinkedIn ↗</Pill>
+            <Pill href={`mailto:${SITE.email}`}>Email </Pill>
+            <Pill href={SITE.linkedinUrl}>LinkedIn </Pill>
           </div>
         </div>
       </section>
