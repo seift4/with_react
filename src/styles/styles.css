@@ -30,10 +30,8 @@ section{padding:0 5vw}
 .logo{display:inline-flex;align-items:center;position:relative}
 .logo img{display:block;height:auto;width:95px}
 
-.logo-b{opacity:1;transition:opacity .5s ease}
-.logo-w{position:absolute;inset:0;opacity:0;transition:opacity .5s ease}
-:root[data-theme="dark"] .logo-b{opacity:0}
-:root[data-theme="dark"] .logo-w{opacity:1}
+.logo-b{opacity:0;transition:opacity .5s ease}
+.logo-w{position:absolute;inset:0;opacity:1;transition:opacity .5s ease}
 /* blend variant – inside header.site whose mix-blend-mode:difference inverts white automatically */
 .logo-blend .logo-b{display:none}
 .logo-blend .logo-w{position:static;opacity:1}
