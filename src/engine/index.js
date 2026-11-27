@@ -210,7 +210,13 @@ addEventListener('resize',hsMeasure);addEventListener('load',hsMeasure);
 function apply(n,hash){
   const old=VIEWS[cur];old.classList.remove('on');inV('.in',old).forEach(e=>e.classList.remove('in'));
   cur=n;curH=location.hash.slice(1);if(n==='case')renderCase(+curH.slice(5));VIEWS[n].classList.add('on');body.classList.toggle('inner',n!=='home');body.classList.remove('hdn');
-  document.title=(n==='home'?SITE.name+' – '+SITE.role:LABEL[n]+' – '+SITE.name);
+  let pageTitle = n === 'home' ? SITE.name + ' – ' + SITE.role : LABEL[n] + ' – ' + SITE.name;
+  if (n === 'case' && curH) {
+    const id = +curH.slice(5);
+    const p = PROJECTS.find(item => item.id === id);
+    if (p) pageTitle = p.title.join(' ') + ' – ' + SITE.name;
+  }
+  document.title = pageTitle;
   inV('[data-count]',VIEWS[n]).forEach(e=>{e._s=0;e.textContent='0'});
   scrollTo({top:0,behavior:'instant'});sy=0;
   if(n==='home'){measure()}hsMeasure();
@@ -219,7 +225,14 @@ function apply(n,hash){
 function swap(n,hash){
   if(swapping)return;
   if(!mo()){apply(n,hash);return}
-  swapping=true;const pt=$('#pt');pt.firstChild.textContent=LABEL[n];
+  swapping=true;const pt=$('#pt');
+  let label = LABEL[n];
+  if (n === 'case' && hash) {
+    const id = +hash.slice(5);
+    const p = PROJECTS.find(item => item.id === id);
+    if (p) label = p.title.join(' ');
+  }
+  pt.firstChild.textContent=label;
   pt.style.transition='none';pt.style.transform='translateY(100%)';pt.offsetHeight;
   pt.style.transition='transform .75s cubic-bezier(.7,0,.2,1)';pt.style.transform='none';
   setTimeout(()=>{apply(n,hash);pt.style.transition='transform .75s cubic-bezier(.7,0,.2,1) .15s';pt.style.transform='translateY(-100%)';setTimeout(()=>swapping=false,950)},800);

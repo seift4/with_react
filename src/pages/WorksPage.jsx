@@ -4,12 +4,9 @@ import Pill from '../components/ui/Pill'
 import HorizontalGallery, { PhotoCard } from '../components/ui/HorizontalGallery'
 import NextLink from '../components/ui/NextLink'
 
-const FUN = [ // "Built for fun" cards: [label, [colorTop, colorBottom]]
-  ['Experiment', ['#cfd8ee', '#aab6d8']],
-  ['Prototype', ['#e3d6c8', '#cdb69c']],
-  ['Tool', ['#cfe0d3', '#9bbfa6']],
-  ['Toy', ['#e0cfe0', '#bf9bbf']],
-]
+const PROJECT_IMAGES = PROJECTS.flatMap(p =>
+  p.images.map(img => ({ src: img.src, colors: img.colors || p.colors }))
+)
 const grad = (c) => `linear-gradient(135deg,${c[0]},${c[1]})`
 
 /**
@@ -51,13 +48,13 @@ export default function WorksPage() {
               <p>Short story of the problem, the process and the outcome.</p>
               <Pill href={`#case-${p.id}`}>Read more →</Pill>
             </div>
-            <div className="vis">Project image</div>
+            <div className="vis" style={{ backgroundImage: `url(${p.cover})`, backgroundSize: 'cover', backgroundPosition: 'center' }}></div>
           </div>
         ))}
       </section>
 
       <HorizontalGallery label="Built for fun">
-        {FUN.map(([label, colors], i) => <PhotoCard key={label} n={`0${i + 1}`} label={label} colors={colors} />)}
+        {PROJECT_IMAGES.map(({ src, colors }, i) => <PhotoCard key={src} n={`0${i + 1}`} label="" src={src} colors={colors} />)}
       </HorizontalGallery>
 
       <NextLink to="#contact-me" title="Contact →" />

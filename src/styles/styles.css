@@ -17,7 +17,7 @@
 /* ====================================================================
    1  VARIABLES & BASE
    ==================================================================== */
-:root{--bg:#e8e8e4;--ink:#141414;--mute:#6b6b68;--line:#bdbdb8;--card:#dcdcd7;
+:root{--bg:#e8e8e4;--ink:#141414;--mute:#6b6b68;--line:#bdbdb8;--card:#dcdcd7;--nav-bg:#fff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141414;--ink:#ecece8;--mute:#9a9a96;--line:#3a3a38;--card:#232322}}
 :root[data-theme="dark"]{--bg:#141414;--ink:#ecece8;--mute:#9a9a96;--line:#3a3a38;--card:#232322}
@@ -32,6 +32,12 @@ section{padding:0 5vw}
 
 .logo-b{opacity:0;transition:opacity .5s ease}
 .logo-w{position:absolute;inset:0;opacity:1;transition:opacity .5s ease}
+/* light mode: black logo shows, white hides */
+:root:not([data-theme="dark"]) .logo-b{opacity:1}
+:root:not([data-theme="dark"]) .logo-w{opacity:0}
+/* dark mode: white logo shows, black hides */
+:root[data-theme="dark"] .logo-b{opacity:0}
+:root[data-theme="dark"] .logo-w{opacity:1}
 /* blend variant – inside header.site whose mix-blend-mode:difference inverts white automatically */
 .logo-blend .logo-b{display:none}
 .logo-blend .logo-w{position:static;opacity:1}
@@ -74,7 +80,7 @@ nav a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:5
 .filters .pill.on{border-color:var(--ink)}
 .filters sup{font-size:10px;opacity:.6}
 .count{text-align:right}
-.track{display:flex;gap:56px;overflow-x:auto;padding-bottom:30px;scroll-snap-type:x proximity}
+.track{display:flex;gap:24px;overflow-x:auto;padding-bottom:30px;scroll-snap-type:x proximity}
 .intro{flex:0 0 min(34vw,520px)}
 .intro h2{font-size:clamp(64px,9vw,150px);line-height:.9;font-weight:400;text-transform:uppercase;margin-bottom:48px}
 .intro p{font-size:18px;line-height:1.7;max-width:400px;margin-bottom:40px}
@@ -133,8 +139,8 @@ nav a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:5
    6  THEME SWITCH
    ==================================================================== */
 /* theme switch */
-.sw{position:fixed;right:5vw;bottom:calc(36px + env(safe-area-inset-bottom,0px));width:84px;height:44px;border:1px solid var(--ink);border-radius:999px;background:var(--bg);box-shadow:0 6px 18px rgba(0,0,0,.12);cursor:pointer;z-index:5;padding:0;transition:background .4s ease,border-color .4s ease}
-.sw i{position:absolute;top:4px;left:4px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#666,#000 60%);transition:transform .45s cubic-bezier(.2,.7,.1,1),background .45s ease}
+.sw{position:fixed;right:5vw;bottom:calc(36px + env(safe-area-inset-bottom,0px));width:84px;height:44px;border:1px solid var(--ink);border-radius:999px;background:var(--bg);box-shadow:0 6px 18px rgba(0,0,0,.12);cursor:pointer;z-index:5;padding:0;transition:background .5s cubic-bezier(.4,0,.2,1),border-color .5s cubic-bezier(.4,0,.2,1)}
+.sw i{position:absolute;top:4px;left:4px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#666,#000 60%);transition:transform .5s cubic-bezier(.4,0,.2,1),background .5s cubic-bezier(.4,0,.2,1),box-shadow .3s ease}
 :root[data-theme="dark"] .sw i{transform:translateX(40px);background:radial-gradient(circle at 35% 30%,#fff,#aaa 70%)}
 
 
@@ -215,9 +221,13 @@ nav a:hover:after{transform:scaleX(1);transform-origin:0 0}
    ==================================================================== */
 .view{display:none}.view.on{display:block}
 .statement .stick{align-content:center}.stick .pill{margin-top:40px}
-header.site{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:flex-start;padding:26px 5vw;mix-blend-mode:difference;color:#fff;background:var(--bg);transform:translateY(-130%);transition:transform .6s cubic-bezier(.7,0,.2,1);pointer-events:none}
+header.site{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:flex-start;padding:26px 5vw;color:var(--ink);background:var(--bg);transform:translateY(-130%);transition:transform .6s cubic-bezier(.7,0,.2,1),background .5s ease,color .5s ease,border-color .5s ease;pointer-events:none}
 header.site>*{pointer-events:auto}header.site .brand{font-size:20px}header.site nav{display:flex;gap:36px}
-header.site .mot{color:#fff}header.site .mot i{border-color:#fff}header.site .mot i:after{background:#fff}header.site nav a:after{background:#fff}
+header.site .mot{color:var(--ink)}header.site .mot i{border-color:var(--ink)}header.site .mot i:after{background:var(--ink)}header.site nav a:after{background:var(--ink)}
+header.site .menu-btn{color:var(--ink)}
+/* mobile menu bg by theme */
+#menu{background:var(--bg);color:var(--ink)}
+#menu .mot{color:var(--ink)}#menu .mot i{border-color:var(--ink)}#menu .mot i:after{background:var(--ink)}
 body.inner header.site{transform:none}body.inner.hdn header.site{transform:translateY(-130%)}
 #pt{position:fixed;inset:0;background:var(--ink);color:var(--bg);z-index:90;display:grid;place-items:center;transform:translateY(100%);font-size:clamp(48px,10vw,160px);text-transform:uppercase;font-weight:300;pointer-events:none}
 

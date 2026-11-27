@@ -1,4 +1,5 @@
 import { SITE } from '../data/site'
+import { PROJECTS } from '../data/projects'
 import PageHero from '../components/ui/PageHero'
 import ScrubText from '../components/ui/ScrubText'
 import Stat from '../components/ui/Stat'
@@ -23,13 +24,9 @@ const JOBS = [ // [dates, title, description]
 ]
 const SKILLS_ROW_1 = 'Design systems • UX research • Prototyping • Front-end • AI products •' // solid text row
 const SKILLS_ROW_2 = 'Figma • Claude Code • Cursor • Research • Motion • Strategy •'            // outlined row, runs the other way
-const PHOTOS = [ // "Off the clock" cards: [label, [colorTop, colorBottom]]
-  ['Reading', ['#cfd8ee', '#aab6d8']],
-  ['Sketching', ['#e3d6c8', '#cdb69c']],
-  ['Photography', ['#d3d3cf', '#8d8d89']],
-  ['Badminton', ['#cfe0d3', '#9bbfa6']],
-  ['Crochet', ['#e0cfe0', '#bf9bbf']],
-]
+const PROJECT_IMAGES = PROJECTS.flatMap(p =>
+  p.images.map(img => ({ src: img.src, label: img.label || '' }))
+)
 
 /**
  * AboutPage – route #about-me. Sections:
@@ -61,7 +58,7 @@ export default function AboutPage() {
       </div>
 
       <HorizontalGallery label="Off the clock">
-        {PHOTOS.map(([label, colors], i) => <PhotoCard key={label} n={`0${i + 1}`} label={label} colors={colors} />)}
+        {PROJECT_IMAGES.map(({ src, label }, i) => <PhotoCard key={src} n={`0${i + 1}`} label={label} src={src} />)}
       </HorizontalGallery>
 
       <NextLink to="#works" title="Work →" />

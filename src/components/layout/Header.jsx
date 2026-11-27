@@ -8,7 +8,7 @@ import Logo from './Logo'
 export default function Header() {
   return (
     <header className="site">
-      <Logo variant="blend" className="logo" />
+      <Logo className="logo" />
       <nav>
         <a href="#home">home</a>
         <a href="#works">Work</a>
