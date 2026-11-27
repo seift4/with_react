@@ -8,22 +8,22 @@ import HorizontalGallery, { PhotoCard } from '../components/ui/HorizontalGallery
 import NextLink from '../components/ui/NextLink'
 
 // ---- Edit your About content here ------------------------------------
-const INTRO = 'Product designer, part-time engineer, full-time curious. Based in the city, working with teams that build AI products.'
-const BIO = 'I start with research and end in code. I care about the small details that make software feel calm, fast and human, and I use AI tools to move quicker without letting the quality slip.'
+const INTRO = 'Web developer, creative thinker, and full-time learner. Based in Cairo, building modern websites and digital experiences from concept to launch.'
+const BIO = 'I turn ideas into complete websites, from the first concept to the final line of code. I focus on the details that make every experience feel smooth, fast, and intuitive, using modern technologies and AI tools to work smarter without compromising quality.'
 const STATS = [ // [number, suffix, label]
-  [6, '+', 'Years designing'],
-  [20, '+', 'Products shipped'],
-  [3, '', 'Cities lived in'],
+  [1, '+', 'Years experience'],
+  [5, '+', 'Projects shipped'],
+  [100, '%', 'Creativity'],
   [100, '%', 'Curiosity'],
 ]
-const JOBS = [ // [dates, title, description]
-  ['2025 — Now', 'Product Designer', `${SITE.company}. Designing AI products end to end, from research to production-ready components.`],
-  ['2023 — 2025', 'Founding Designer', 'Company name. Built the first product and its design system from zero.'],
-  ['2021 — 2023', 'Master’s in Design', 'University name. Where design took over from engineering.'],
-  ['2017 — 2021', 'B.S. Computer Science', 'University name. Learned to build before learning to design.'],
-]
-const SKILLS_ROW_1 = 'Design systems • UX research • Prototyping • Front-end • AI products •' // solid text row
-const SKILLS_ROW_2 = 'Figma • Claude Code • Cursor • Research • Motion • Strategy •'            // outlined row, runs the other way
+const JOBS = [
+['2026 — Present', 'Freelance Web Developer', 'Started my freelance journey, building websites and digital experiences for clients.'],
+['Jan 2026 — Present', 'Front-End Developer', 'Mavero Agency. Started my first professional role, developing modern and responsive web experiences.'],
+['2025', 'NTI Web Development Scholarship', 'Completed professional training at the National Telecommunication Institute (NTI), focusing on modern web development.'],
+['2024 — Present', 'Computer Science Student', 'Faculty of Computers and Artificial Intelligence, Cairo University. Started my journey in programming and software development.'],
+];
+const SKILLS_ROW_1 = ' • web development • ui/ux • Front-end • AI •' // solid text row
+const SKILLS_ROW_2 = 'Figma • React • UI Development  • Creative •'            // outlined row, runs the other way
 const PROJECT_IMAGES = PROJECTS.flatMap(p =>
   p.images.map(img => ({ src: img.src, label: img.label || '' }))
 )
