@@ -129,6 +129,7 @@ export default function HomePage() {
           <div className="list">
             <div><span className="label">Email</span><span>{SITE.email}</span><button className="pill" id="copy">Copy</button></div>
             <div><span className="label">LinkedIn</span><span>{SITE.linkedin}</span><a className="pill" href={SITE.linkedinUrl}>Open ↗</a></div>
+            <div><span className="label">WhatsApp</span><span>{SITE.whatsapp}</span><a className="pill" href={SITE.whatsappUrl}>Open ↗</a></div>
           </div>
           <Pill href="#contact-me" style={{ marginTop: '28px' }}>Open contact page →</Pill>
           <div className="legal"><span>{SITE.city}</span><span>© {SITE.year}</span></div>
