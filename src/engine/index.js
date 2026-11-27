@@ -255,7 +255,7 @@ $$('.scrub').forEach(el=>{el.innerHTML=el.textContent.trim().split(/\s+/).map(w=
 /* works filter + preview */
 const rows=$$('.rw'),pv=$('#pv');
 $$('.fl .pill').forEach(b=>b.onclick=()=>{$$('.fl .pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;let i=0;rows.forEach(r=>{const s=f==='all'||r.dataset.t.split(' ').includes(f);r.classList.toggle('hide',!s);r.classList.remove('in');if(s){setTimeout(()=>r.classList.add('in'),60+i*90);i++}})});
-rows.forEach(r=>{r.addEventListener('mouseenter',()=>{pv.style.background=r.dataset.c;pv.classList.add('on')});r.addEventListener('mouseleave',()=>pv.classList.remove('on'))});
+rows.forEach(r=>{r.addEventListener('mouseenter',()=>{if(r.dataset.img){pv.style.backgroundImage='url('+r.dataset.img+')';pv.style.backgroundSize='cover';pv.style.backgroundPosition='center';pv.style.backgroundColor=''}else{pv.style.background=r.dataset.c}pv.classList.add('on')});r.addEventListener('mouseleave',()=>pv.classList.remove('on'))});
 /* contact */
 $$('.chips .pill').forEach(c=>c.onclick=()=>c.classList.toggle('on'));
 $('.cp').onclick=function(){try{navigator.clipboard.writeText(SITE.email)}catch(e){}this.textContent='Copied';setTimeout(()=>this.textContent='Copy',1500)};

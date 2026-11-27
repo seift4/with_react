@@ -29,7 +29,7 @@ export default function WorksPage() {
       {/* Index list. data-t = filter tags, data-c = colour of the floating preview */}
       <section className="idx">
         {PROJECTS.map((p) => (
-          <a key={p.id} className="rw rv" href={`#case-${p.id}`} data-t={p.tags.join(' ')} data-c={grad(p.colors)}>
+          <a key={p.id} className="rw rv" href={`#case-${p.id}`} data-t={p.tags.join(' ')} data-c={grad(p.colors)} data-img={p.cover}>
             <i>0{p.id}</i>
             <h3>{p.title.join(' ')}</h3>
             <span>{p.area}</span>
