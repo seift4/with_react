@@ -191,7 +191,7 @@ export const PROJECTS = [
     { label: '', src: '/P-5-1.png', colors: ['#cfcfcb', '#9a9a96'] },
     { label: ' ', src: '/P-5-2.png', colors: ['#9a9a96', '#858580'] },
     { label: ' ', src: '/P-5-3.png', colors: ['#858580', '#cfcfcb'] },
-    { label: ' ', src: '/B54.png', colors: ['#cfcfcb', '#dcdcd7'] },
+    { label: ' ', src: '/P-5-4.png', colors: ['#cfcfcb', '#dcdcd7'] },
   ],
 }
 ]
