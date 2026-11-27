@@ -8,6 +8,7 @@
 //  Runs once, after React has rendered (see App.jsx).
 // =====================================================================
 import { SITE, MARQUEE_TEXT } from '../data/site'
+import { PROJECTS } from '../data/projects'
 
 export default function initEngine(){
 
