@@ -368,7 +368,7 @@ nav{gap:18px;flex-wrap:wrap;justify-content:flex-end}.bar{grid-template-columns:
 html{-webkit-text-size-adjust:100%}
 .view{overflow-x:clip}
 .menu-btn{display:none;background:none;border:0;font-family:inherit;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:8px 0;cursor:pointer}
-header.site .menu-btn{color:#fff}
+header.site .menu-btn{color:var(--ink)}
 #menu{position:fixed;inset:0;background:var(--ink);color:var(--bg);z-index:85;display:none;flex-direction:column;justify-content:space-between;padding:22px 20px calc(26px + env(safe-area-inset-bottom,0px));transform:translateY(-100%);visibility:hidden;transition:transform .7s cubic-bezier(.7,0,.2,1),visibility 0s .7s}
 body.menu-open #menu{transform:none;visibility:visible;transition:transform .7s cubic-bezier(.7,0,.2,1),visibility 0s}
 .menu-x{align-self:flex-end;background:none;border:0;color:inherit;font-family:inherit;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:8px 0;cursor:pointer}
