@@ -3,6 +3,7 @@ import PageHero from '../components/ui/PageHero'
 import Pill from '../components/ui/Pill'
 import HorizontalGallery, { PhotoCard } from '../components/ui/HorizontalGallery'
 import NextLink from '../components/ui/NextLink'
+import DeviceShot from '../components/ui/DeviceShot'
 
 const PROJECT_IMAGES = PROJECTS.flatMap(p =>
   p.images.map(img => ({ src: img.src, colors: img.colors || p.colors }))
@@ -48,7 +49,7 @@ export default function WorksPage() {
               <p>Short story of the problem, the process and the outcome.</p>
               <Pill href={`#case-${p.id}`}>Read more →</Pill>
             </div>
-            <div className="vis" style={{ backgroundImage: `url(${p.cover})`, backgroundSize: 'cover', backgroundPosition: 'center' }}></div>
+            <DeviceShot p={p} className="vis" />
           </div>
         ))}
       </section>
