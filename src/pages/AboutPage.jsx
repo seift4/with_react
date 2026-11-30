@@ -57,8 +57,8 @@ export default function AboutPage() {
         <div className="mrow rev"><span>{SKILLS_ROW_2}</span><span>{SKILLS_ROW_2}</span></div>
       </div>
 
-      <HorizontalGallery label="Off the clock">
-        {PROJECT_IMAGES.map(({ src, label }, i) => <PhotoCard key={src} n={`0${i + 1}`} label={label} src={src} />)}
+      <HorizontalGallery label="Recent work">
+        {PROJECT_IMAGES.map(({ src, label }, i) => <PhotoCard key={src} n={String(i + 1).padStart(2, '0')} label={label} src={src} />)}
       </HorizontalGallery>
 
       <NextLink to="#works" title="Work →" />

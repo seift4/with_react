@@ -30,7 +30,7 @@ function ProjectGallery({ images, colors }) {
       <div className="label rv" style={{ marginBottom: '4vh' }}>Project screens</div>
       <HorizontalGallery>
         {images.map((img, i) => (
-          <PhotoCard key={img.label} n={`0${i + 1}`} label={img.label} src={img.src} colors={img.colors || colors} />
+          <PhotoCard key={img.src} n={String(i + 1).padStart(2, '0')} label={img.label} src={img.src} colors={img.colors || colors} />
         ))}
       </HorizontalGallery>
     </section>
@@ -73,6 +73,9 @@ function CaseContent({ p }) {
 
       {/* 5. Project Gallery - multiple screens */}
       {p.images && p.images.length > 0 && <ProjectGallery images={p.images} colors={p.colors} />}
+
+      {/* Navigation buttons again at the end */}
+      <CaseNavigation p={p} />
 
       {/* Next project link */}
       <NextLink to={`#case-${next.id}`} label="Next project" title={`${next.title.join(' ')} →`} />
