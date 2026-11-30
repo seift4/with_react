@@ -35,6 +35,16 @@ export const PROJECTS = [
   cover: '/p-3.png',
   website: 'https://artofartdirection.com',
 
+  title: ['Mavero', 'Agency'],
+  status: 'Shipped',
+  tags: ['product', 'development', 'brand'],
+  area: 'Creative Agency',
+  year: '2026',
+  colors: ['#cfd8ee', '#e0d9ee'],
+  cover: '/p-1.png',
+  mockup: { laptop: '/mockups/1-laptop.webp', phone: '/mockups/1-phone.webp' },
+  website: 'https://maveroagency.com',
+
   // ---- home page card ----
   cardRole: 'Front-End Developer · Educational Website',
   cardDesc: 'An educational platform designed to present creative courses and help designers develop their art direction skills.',
@@ -51,10 +61,17 @@ export const PROJECTS = [
   overview: 'I developed a modern educational website for Art of Art Direction, transforming its creative identity into a complete digital learning experience. The website showcases courses, learning sections, instructor information, and educational content through a structured and responsive interface.',
 
   images: [
+<<<<<<< HEAD
     { label: '', src: '/P-3-1.png', colors: ['#d2cbd3', '#b9aebb'] },
     { label: ' ', src: '/P-3-2.png', colors: ['#b9aebb', '#a396b3'] },
     { label: ' ', src: '/P-3-3.png', colors: ['#a396b3', '#d2cbd3'] },
     { label: ' ', src: '/P-3-4.png', colors: ['#d2cbd3', '#dfd8df'] },
+=======
+    { label: '', src: '/P-1-1.webp', colors: ['#cfd8ee', '#e0d9ee'] },
+    { label: ' ', src: '/P-1-2.webp', colors: ['#e0d9ee', '#c5d3ee'] },
+    { label: ' ', src: '/P-1-3.webp', colors: ['#c5d3ee', '#cfd8ee'] },
+    { label: ' ', src: '/P-1-4.webp', colors: ['#cfd8ee', '#d2cbd3'] },
+>>>>>>> e3256470afd9f8cee4d11f9d21b3d1a9ed6e2672
   ],
 },
 
@@ -68,6 +85,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#d6cfc4', '#c4b8a6'],
   cover: '/p-2.png',
+  mockup: { laptop: '/mockups/2-laptop.webp', phone: '/mockups/2-phone.webp' },
   website: 'https://boukak-s.vercel.app',
 
   // ---- home page card ----
@@ -86,10 +104,10 @@ export const PROJECTS = [
   overview: 'I developed a complete website for Boukak, showcasing its digital loyalty cards, rewards systems, analytics, and smart notifications. The project includes 12 pages, Arabic and English support, and light and dark themes, delivering a responsive and seamless user experience.',
 
   images: [
-    { label: '', src: '/P-2-1.png', colors: ['#d6cfc4', '#c4b8a6'] },
-    { label: ' ', src: '/P-2-2.png', colors: ['#c4b8a6', '#b8a096'] },
-    { label: ' ', src: '/P-2-3.png', colors: ['#b8a096', '#d6cfc4'] },
-    { label: '', src: '/P-2-4.png', colors: ['#d6cfc4', '#e8e0d8'] },
+    { label: '', src: '/P-2-1.webp', colors: ['#d6cfc4', '#c4b8a6'] },
+    { label: ' ', src: '/P-2-2.webp', colors: ['#c4b8a6', '#b8a096'] },
+    { label: ' ', src: '/P-2-3.webp', colors: ['#b8a096', '#d6cfc4'] },
+    { label: '', src: '/P-2-4.webp', colors: ['#d6cfc4', '#e8e0d8'] },
   ],
 },
 
@@ -100,9 +118,16 @@ export const PROJECTS = [
   tags: ['product', 'development', 'brand'],
   area: 'Creative Agency',
   year: '2026',
+<<<<<<< HEAD
   colors: ['#cfd8ee', '#e0d9ee'],
   cover: '/p-1.png',
   website: 'https://maveroagency.com',
+=======
+  colors: ['#d2cbd3', '#b9aebb'],
+  cover: '/p-3.png',
+  mockup: { laptop: '/mockups/3-laptop.webp', phone: '/mockups/3-phone.webp' },
+  website: 'https://artofartdirection.com',
+>>>>>>> e3256470afd9f8cee4d11f9d21b3d1a9ed6e2672
 
   // ---- home page card ----
   cardRole: 'Front-End Developer · Agency Website',
@@ -121,10 +146,17 @@ export const PROJECTS = [
 
   // Project images for the gallery
   images: [
+<<<<<<< HEAD
     { label: '', src: '/P-1-1.PNG', colors: ['#cfd8ee', '#e0d9ee'] },
     { label: ' ', src: '/P-1-2.png', colors: ['#e0d9ee', '#c5d3ee'] },
     { label: ' ', src: '/P-1-3.png', colors: ['#c5d3ee', '#cfd8ee'] },
     { label: ' ', src: '/P-1-4.png', colors: ['#cfd8ee', '#d2cbd3'] },
+=======
+    { label: '', src: '/P-3-1.webp', colors: ['#d2cbd3', '#b9aebb'] },
+    { label: ' ', src: '/P-3-2.webp', colors: ['#b9aebb', '#a396b3'] },
+    { label: ' ', src: '/P-3-3.webp', colors: ['#a396b3', '#d2cbd3'] },
+    { label: ' ', src: '/P-3-4.webp', colors: ['#d2cbd3', '#dfd8df'] },
+>>>>>>> e3256470afd9f8cee4d11f9d21b3d1a9ed6e2672
   ],
 },
 
@@ -137,6 +169,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#c9d1cb', '#a3b3a8'],
   cover: '/p-4.png',
+  mockup: { laptop: '/mockups/4-laptop.webp', phone: '/mockups/4-phone.webp' },
   website: 'https://carmel.beauty/',
 
   // ---- home page card ----
@@ -155,10 +188,10 @@ export const PROJECTS = [
   overview: 'I worked on developing and customizing Carmel Beauty’s online store, creating a modern shopping experience that highlights premium beauty products and global brands. The website features organized product collections, shopping functionality, bilingual support, and a responsive design.',
 
   images: [
-    { label: '', src: '/P-4-1.png', colors: ['#c9d1cb', '#a3b3a8'] },
-    { label: ' ', src: '/P-4-2.png', colors: ['#a3b3a8', '#8ba894'] },
-    { label: ' ', src: '/P-4-3.png', colors: ['#8ba894', '#c9d1cb'] },
-    { label: ' ', src: '/P-4-4.png', colors: ['#c9d1cb', '#d6e0db'] },
+    { label: '', src: '/P-4-1.webp', colors: ['#c9d1cb', '#a3b3a8'] },
+    { label: ' ', src: '/P-4-2.webp', colors: ['#a3b3a8', '#8ba894'] },
+    { label: ' ', src: '/P-4-3.webp', colors: ['#8ba894', '#c9d1cb'] },
+    { label: ' ', src: '/P-4-4.webp', colors: ['#c9d1cb', '#d6e0db'] },
   ],
 },
 
@@ -171,6 +204,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#cfcfcb', '#9a9a96'],
   cover: '/p-5.png',
+  mockup: { laptop: '/mockups/5-laptop.webp', phone: '/mockups/5-phone.webp' },
   website: 'https://localbazar.qa/',
 
   // ---- home page card ----
@@ -189,10 +223,10 @@ export const PROJECTS = [
   overview: 'I worked on developing and customizing Local Bazar, an e-commerce platform designed to connect customers with local brands and products. The website features organized product categories, brand collections, product browsing, shopping functionality, and a responsive interface tailored to the Qatari market.',
 
   images: [
-    { label: '', src: '/P-5-1.png', colors: ['#cfcfcb', '#9a9a96'] },
-    { label: ' ', src: '/P-5-2.png', colors: ['#9a9a96', '#858580'] },
-    { label: ' ', src: '/P-5-3.png', colors: ['#858580', '#cfcfcb'] },
-    { label: ' ', src: '/P-5-4.png', colors: ['#cfcfcb', '#dcdcd7'] },
+    { label: '', src: '/P-5-1.webp', colors: ['#cfcfcb', '#9a9a96'] },
+    { label: ' ', src: '/P-5-2.webp', colors: ['#9a9a96', '#858580'] },
+    { label: ' ', src: '/P-5-3.webp', colors: ['#858580', '#cfcfcb'] },
+    { label: ' ', src: '/P-5-4.webp', colors: ['#cfcfcb', '#dcdcd7'] },
   ],
 }
 ]

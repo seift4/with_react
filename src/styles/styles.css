@@ -402,7 +402,7 @@ body.menu-open .mlinks a{opacity:1;transform:none;transition-delay:calc(.3s + va
   #menu{display:flex}
   .top nav,header.site nav{display:none}.menu-btn{display:inline-flex}
   .sw{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:68px;height:36px}
-  .sw i{width:26px;height:26px;top:4px;left:4px}:root[data-theme=\"dark\"] .sw i{transform:translateX(32px)}
+  .sw i{width:26px;height:26px;top:4px;left:4px}:root[data-theme="dark"] .sw i{transform:translateX(32px)}
   #pv{display:none}
   /* home: hero */
   .hero{min-height:100vh;min-height:100svh;padding-top:24px;padding-bottom:24px}
@@ -469,3 +469,28 @@ body.menu-open .mlinks a{opacity:1;transform:none;transition-delay:calc(.3s + va
 @media (max-width:820px){  .logo img{display:block;height:auto;width:65px}}
 @media (min-width:1800px){.huge,.lead,.ctwo p{max-width:1500px}}
 
+
+/* ---- Device mockups: landscape tablet + phone resting over its right edge, no background ---- */
+.dshot{position:relative;display:grid!important;place-items:center;background:none!important;border-radius:0!important;overflow:visible!important;container-type:size}
+.dshot::before{display:none}
+.dshot-stage{position:relative;aspect-ratio:16/10;width:min(100cqw,160cqh)}
+.dshot img{position:absolute;display:block;height:auto;pointer-events:none;user-select:none;transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.dshot .dshot-laptop{width:68%;left:8%;top:50%;transform:translateY(-50%);filter:drop-shadow(0 18px 26px rgba(20,20,30,.16))}
+.dshot .dshot-phone{width:21%;left:66%;bottom:3%;filter:drop-shadow(-12px 16px 22px rgba(20,20,30,.3))}
+.card:hover .dshot .dshot-laptop{transform:translateY(-50%) translateX(-6px)}
+.card:hover .dshot .dshot-phone{transform:translate(6px,-6px)}
+.dshot-cover{position:absolute;inset:0;padding:3% 0}
+.sk .vis.dshot{background:none!important}
+@media (max-width:820px){.sk .vis.dshot{display:none!important}}
+.large-project-image .cimg-cover{clip-path:none}
+.large-project-image .cfr-cover:has(.dshot-cover){height:70vh;clip-path:none;background:none}
+.large-project-image .cim:has(.dshot-cover){position:absolute;inset:0;background:none!important}
+
+/* ---- Review fixes ---- */
+body.hdn .sw{transform:translateY(140px)!important}
+@media (max-width:820px){.large-project-image .cfr-cover:has(.dshot-cover){height:46vh;height:46svh;min-height:0}}
+.sw{transition:background .5s cubic-bezier(.4,0,.2,1),border-color .5s cubic-bezier(.4,0,.2,1),transform .3s cubic-bezier(.4,0,.2,1)}
+/* ---- Content protection: no text selection, no image dragging (form fields stay usable) ---- */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+img{-webkit-user-drag:none;user-drag:none}

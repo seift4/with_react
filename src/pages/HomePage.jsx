@@ -2,9 +2,10 @@ import { SITE, HERO, STATEMENT } from '../data/site'
 import { PROJECTS, FILTERS } from '../data/projects'
 import Pill from '../components/ui/Pill'
 import Logo from '../components/layout/Logo'
+import DeviceShot from '../components/ui/DeviceShot'
 
 // ---- Text you may want to edit on the home page ---------------------
-const WORK_INTRO = 'Product design for a healthcare AI startup, a B2B marketplace and a luxury resale app, plus a hackathon brand and the things I code for fun. Use the filters above to see them by role.'
+const WORK_INTRO = 'Websites I built for a creative agency, a loyalty platform, an online course and two e-commerce stores. Use the filters above to see them by type.'
 const BIO_LEFT = 'I study Computer Science at Cairo University, where I combine my passion for design and development. I work with modern technologies to design and build websites, turning ideas into real digital experiences while staying hands-on with the code.'
 const BIO_RIGHT = 'When I’m not coding, I’m exploring new technologies, improving my skills, working on creative projects, or learning something new.'
 const countFor = (key) => (key === 'all' ? PROJECTS.length : PROJECTS.filter((p) => p.tags.includes(key)).length)
@@ -36,7 +37,7 @@ export default function HomePage() {
           <button className="menu-btn" aria-label="Open menu">Menu</button>
         </div>
         <h1 className="big"><span className="l">{HERO.line1}</span><span className="r">{HERO.line2}</span></h1>
-        <div className="foot"><div>{SITE.role} at {SITE.company}<br />{SITE.city}</div><a href="#intro">Scroll ↓</a></div>
+        <div className="foot"><div>{SITE.role}{SITE.company.trim() ? ` at ${SITE.company.trim()}` : ''}<br />{SITE.city}</div><a href="#intro">Scroll ↓</a></div>
       </section>
 
       {/* 2. STATEMENT (words are split & coloured by the engine) ------ */}
@@ -78,7 +79,7 @@ export default function HomePage() {
                   <small>0{p.id}</small>{p.title.join(' ')}
                   {p.status === 'In progress' && <> <span className="tag">In progress</span></>}
                 </h3>
-                <div className="shot" style={{ backgroundImage: `url(${p.cover})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+                <DeviceShot p={p} className="shot" />
                 <div className="meta">{p.cardRole}</div>
                 <div className="row">
                   <p>{p.cardDesc}</p>
