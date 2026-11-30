@@ -61,17 +61,16 @@ export const PROJECTS = [
   overview: 'I developed a modern educational website for Art of Art Direction, transforming its creative identity into a complete digital learning experience. The website showcases courses, learning sections, instructor information, and educational content through a structured and responsive interface.',
 
   images: [
-<<<<<<< HEAD
     { label: '', src: '/P-3-1.png', colors: ['#d2cbd3', '#b9aebb'] },
     { label: ' ', src: '/P-3-2.png', colors: ['#b9aebb', '#a396b3'] },
     { label: ' ', src: '/P-3-3.png', colors: ['#a396b3', '#d2cbd3'] },
     { label: ' ', src: '/P-3-4.png', colors: ['#d2cbd3', '#dfd8df'] },
-=======
+
     { label: '', src: '/P-1-1.webp', colors: ['#cfd8ee', '#e0d9ee'] },
     { label: ' ', src: '/P-1-2.webp', colors: ['#e0d9ee', '#c5d3ee'] },
     { label: ' ', src: '/P-1-3.webp', colors: ['#c5d3ee', '#cfd8ee'] },
     { label: ' ', src: '/P-1-4.webp', colors: ['#cfd8ee', '#d2cbd3'] },
->>>>>>> e3256470afd9f8cee4d11f9d21b3d1a9ed6e2672
+
   ],
 },
 
@@ -118,16 +117,16 @@ export const PROJECTS = [
   tags: ['product', 'development', 'brand'],
   area: 'Creative Agency',
   year: '2026',
-<<<<<<< HEAD
+
   colors: ['#cfd8ee', '#e0d9ee'],
   cover: '/p-1.png',
   website: 'https://maveroagency.com',
-=======
+
   colors: ['#d2cbd3', '#b9aebb'],
   cover: '/p-3.png',
   mockup: { laptop: '/mockups/3-laptop.webp', phone: '/mockups/3-phone.webp' },
   website: 'https://artofartdirection.com',
->>>>>>> e3256470afd9f8cee4d11f9d21b3d1a9ed6e2672
+
 
   // ---- home page card ----
   cardRole: 'Front-End Developer · Agency Website',
@@ -146,17 +145,17 @@ export const PROJECTS = [
 
   // Project images for the gallery
   images: [
-<<<<<<< HEAD
+
     { label: '', src: '/P-1-1.PNG', colors: ['#cfd8ee', '#e0d9ee'] },
     { label: ' ', src: '/P-1-2.png', colors: ['#e0d9ee', '#c5d3ee'] },
     { label: ' ', src: '/P-1-3.png', colors: ['#c5d3ee', '#cfd8ee'] },
     { label: ' ', src: '/P-1-4.png', colors: ['#cfd8ee', '#d2cbd3'] },
-=======
+
     { label: '', src: '/P-3-1.webp', colors: ['#d2cbd3', '#b9aebb'] },
     { label: ' ', src: '/P-3-2.webp', colors: ['#b9aebb', '#a396b3'] },
     { label: ' ', src: '/P-3-3.webp', colors: ['#a396b3', '#d2cbd3'] },
     { label: ' ', src: '/P-3-4.webp', colors: ['#d2cbd3', '#dfd8df'] },
->>>>>>> e3256470afd9f8cee4d11f9d21b3d1a9ed6e2672
+
   ],
 },
 
