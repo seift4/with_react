@@ -469,3 +469,19 @@ body.menu-open .mlinks a{opacity:1;transform:none;transition-delay:calc(.3s + va
 @media (max-width:820px){  .logo img{display:block;height:auto;width:65px}}
 @media (min-width:1800px){.huge,.lead,.ctwo p{max-width:1500px}}
 
+
+/* ---- Device mockups: landscape tablet + phone resting over its right edge, no background ---- */
+.dshot{position:relative;display:grid!important;place-items:center;background:none!important;border-radius:0!important;overflow:visible!important;container-type:size}
+.dshot::before{display:none}
+.dshot-stage{position:relative;aspect-ratio:16/10;width:min(100cqw,160cqh)}
+.dshot img{position:absolute;display:block;height:auto;pointer-events:none;user-select:none;transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.dshot .dshot-laptop{width:68%;left:8%;top:50%;transform:translateY(-50%);filter:drop-shadow(0 18px 26px rgba(20,20,30,.16))}
+.dshot .dshot-phone{width:21%;left:66%;bottom:3%;filter:drop-shadow(-12px 16px 22px rgba(20,20,30,.3))}
+.card:hover .dshot .dshot-laptop{transform:translateY(-50%) translateX(-6px)}
+.card:hover .dshot .dshot-phone{transform:translate(6px,-6px)}
+.dshot-cover{position:absolute;inset:0;padding:3% 0}
+.sk .vis.dshot{background:none!important}
+@media (max-width:820px){.sk .vis.dshot{display:none!important}}
+.large-project-image .cimg-cover{clip-path:none}
+.large-project-image .cfr-cover:has(.dshot-cover){height:70vh;clip-path:none;background:none}
+.large-project-image .cim:has(.dshot-cover){position:absolute;inset:0;background:none!important}

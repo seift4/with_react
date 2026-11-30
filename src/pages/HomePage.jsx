@@ -2,6 +2,7 @@ import { SITE, HERO, STATEMENT } from '../data/site'
 import { PROJECTS, FILTERS } from '../data/projects'
 import Pill from '../components/ui/Pill'
 import Logo from '../components/layout/Logo'
+import DeviceShot from '../components/ui/DeviceShot'
 
 // ---- Text you may want to edit on the home page ---------------------
 const WORK_INTRO = 'Product design for a healthcare AI startup, a B2B marketplace and a luxury resale app, plus a hackathon brand and the things I code for fun. Use the filters above to see them by role.'
@@ -78,7 +79,7 @@ export default function HomePage() {
                   <small>0{p.id}</small>{p.title.join(' ')}
                   {p.status === 'In progress' && <> <span className="tag">In progress</span></>}
                 </h3>
-                <div className="shot" style={{ backgroundImage: `url(${p.cover})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+                <DeviceShot p={p} className="shot" />
                 <div className="meta">{p.cardRole}</div>
                 <div className="row">
                   <p>{p.cardDesc}</p>

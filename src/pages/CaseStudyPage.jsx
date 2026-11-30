@@ -4,6 +4,7 @@ import { PROJECTS, STEPS } from '../data/projects'
 import PageHero from '../components/ui/PageHero'
 import ScrubText from '../components/ui/ScrubText'
 import ImageFrame from '../components/ui/ImageFrame'
+import DeviceShot from '../components/ui/DeviceShot'
 import Pill from '../components/ui/Pill'
 import HorizontalGallery, { PhotoCard } from '../components/ui/HorizontalGallery'
 import NextLink from '../components/ui/NextLink'
@@ -50,7 +51,9 @@ function CaseContent({ p }) {
       {/* 2. Large Project Image */}
       <div className="large-project-image">
         <div className="cimg cimg-cover">
-          <ImageFrame className="cfr-cover" label="Project cover" src={p.cover} colors={p.colors} />
+          <ImageFrame className="cfr-cover" label="Project cover" src={p.cover} colors={p.colors}>
+            {p.mockup && <DeviceShot p={p} className="dshot-cover" />}
+          </ImageFrame>
         </div>
       </div>
 

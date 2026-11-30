@@ -33,6 +33,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#cfd8ee', '#e0d9ee'],
   cover: '/p-1.png',
+  mockup: { laptop: '/mockups/1-laptop.webp', phone: '/mockups/1-phone.webp' },
   website: 'https://maveroagency.com',
 
   // ---- home page card ----
@@ -68,6 +69,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#d6cfc4', '#c4b8a6'],
   cover: '/p-2.png',
+  mockup: { laptop: '/mockups/2-laptop.webp', phone: '/mockups/2-phone.webp' },
   website: 'https://boukak-s.vercel.app',
 
   // ---- home page card ----
@@ -102,6 +104,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#d2cbd3', '#b9aebb'],
   cover: '/p-3.png',
+  mockup: { laptop: '/mockups/3-laptop.webp', phone: '/mockups/3-phone.webp' },
   website: 'https://artofartdirection.com',
 
   // ---- home page card ----
@@ -136,6 +139,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#c9d1cb', '#a3b3a8'],
   cover: '/p-4.png',
+  mockup: { laptop: '/mockups/4-laptop.webp', phone: '/mockups/4-phone.webp' },
   website: 'https://carmel.beauty/',
 
   // ---- home page card ----
@@ -170,6 +174,7 @@ export const PROJECTS = [
   year: '2026',
   colors: ['#cfcfcb', '#9a9a96'],
   cover: '/p-5.png',
+  mockup: { laptop: '/mockups/5-laptop.webp', phone: '/mockups/5-phone.webp' },
   website: 'https://localbazar.qa/',
 
   // ---- home page card ----
