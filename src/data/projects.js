@@ -13,7 +13,6 @@ export const FILTERS = [
   { key: 'eng', label: 'Shopify' },
 ]
 
-// The 5 steps shown in every case study's "Process" horizontal scroller
 export const STEPS = [
   ['Research', 'Interviews, shadowing and an audit of what already exists.'],
   ['Define', 'One clear problem statement and a short list of must-haves.'],
@@ -28,7 +27,7 @@ export const PROJECTS = [
   id: 1,
   title: ['Art of', 'Art Direction'],
   status: 'Shipped',
-  tags: ['product', 'education', 'development'],
+  tags: ['product', 'education', 'development','brand'],
   area: 'Online Learning Platform',
   year: '2026',
   colors: ['#d2cbd3', '#b9aebb'],
