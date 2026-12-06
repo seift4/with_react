@@ -63,41 +63,6 @@ export const PROJECTS = [
 
 {
   id: 2,
-  title: ['Boukak', ''],
-  status: 'Shipped',
-  tags: ['product', 'saas', 'development'],
-  area: 'Customer Loyalty Platform',
-  year: '2026',
-  colors: ['#d6cfc4', '#c4b8a6'],
-  cover: '/p-2.png',
-  mockup: { laptop: '/mockups/2-laptop.webp', phone: '/mockups/2-phone.webp' },
-  website: 'https://boukak-s.vercel.app',
-
-  // ---- home page card ----
-  cardRole: 'Front-End Developer · SaaS Platform',
-  cardDesc: 'A modern digital loyalty platform helping businesses manage rewards, customer engagement, and loyalty programs.',
-  result: 'Developed a complete bilingual website with 12 pages.',
-  cta: 'View case study',
-
-  // ---- case-study page ----
-  role: 'Front-End Developer',
-  team: 'Client Project',
-  platform: 'Website',
-
-  summary: 'A modern website presenting a complete customer loyalty solution, helping businesses build stronger customer relationships.',
-
-  overview: 'I developed a complete website for Boukak, showcasing its digital loyalty cards, rewards systems, analytics, and smart notifications. The project includes 12 pages, Arabic and English support, and light and dark themes, delivering a responsive and seamless user experience.',
-
-  images: [
-    { label: '', src: '/P-2-1.webp', colors: ['#d6cfc4', '#c4b8a6'] },
-    { label: ' ', src: '/P-2-2.webp', colors: ['#c4b8a6', '#b8a096'] },
-    { label: ' ', src: '/P-2-3.webp', colors: ['#b8a096', '#d6cfc4'] },
-    { label: '', src: '/P-2-4.webp', colors: ['#d6cfc4', '#e8e0d8'] },
-  ],
-},
-
-{
-  id: 3,
   title: ['Art of', 'Art Direction'],
   status: 'Shipped',
   tags: ['product', 'education', 'development'],
@@ -132,6 +97,41 @@ export const PROJECTS = [
     { label: ' ', src: '/P-3-3.webp', colors: ['#a396b3', '#d2cbd3'] },
     { label: ' ', src: '/P-3-4.webp', colors: ['#d2cbd3', '#dfd8df'] },
 
+  ],
+},
+
+{
+  id: 3,
+  title: ['Boukak', ''],
+  status: 'Shipped',
+  tags: ['product', 'saas', 'development'],
+  area: 'Customer Loyalty Platform',
+  year: '2026',
+  colors: ['#d6cfc4', '#c4b8a6'],
+  cover: '/p-2.png',
+  mockup: { laptop: '/mockups/2-laptop.webp', phone: '/mockups/2-phone.webp' },
+  website: 'https://boukak-s.vercel.app',
+
+  // ---- home page card ----
+  cardRole: 'Front-End Developer · SaaS Platform',
+  cardDesc: 'A modern digital loyalty platform helping businesses manage rewards, customer engagement, and loyalty programs.',
+  result: 'Developed a complete bilingual website with 12 pages.',
+  cta: 'View case study',
+
+  // ---- case-study page ----
+  role: 'Front-End Developer',
+  team: 'Client Project',
+  platform: 'Website',
+
+  summary: 'A modern website presenting a complete customer loyalty solution, helping businesses build stronger customer relationships.',
+
+  overview: 'I developed a complete website for Boukak, showcasing its digital loyalty cards, rewards systems, analytics, and smart notifications. The project includes 12 pages, Arabic and English support, and light and dark themes, delivering a responsive and seamless user experience.',
+
+  images: [
+    { label: '', src: '/P-2-1.webp', colors: ['#d6cfc4', '#c4b8a6'] },
+    { label: ' ', src: '/P-2-2.webp', colors: ['#c4b8a6', '#b8a096'] },
+    { label: ' ', src: '/P-2-3.webp', colors: ['#b8a096', '#d6cfc4'] },
+    { label: '', src: '/P-2-4.webp', colors: ['#d6cfc4', '#e8e0d8'] },
   ],
 },
 
