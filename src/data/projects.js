@@ -25,15 +25,6 @@ export const PROJECTS = [
   
 {
   id: 1,
-  title: ['Art of', 'Art Direction'],
-  status: 'Shipped',
-  tags: ['product', 'education', 'development','brand'],
-  area: 'Online Learning Platform',
-  year: '2026',
-  colors: ['#d2cbd3', '#b9aebb'],
-  cover: '/p-3.png',
-  website: 'https://artofartdirection.com',
-
   title: ['Mavero', 'Agency'],
   status: 'Shipped',
   tags: ['product', 'development', 'brand'],
@@ -45,25 +36,21 @@ export const PROJECTS = [
   website: 'https://maveroagency.com',
 
   // ---- home page card ----
-  cardRole: 'Front-End Developer · Educational Website',
-  cardDesc: 'An educational platform designed to present creative courses and help designers develop their art direction skills.',
-  result: 'Developed a professional online course website.',
+  cardRole: 'Front-End Developer · Agency Website',
+  cardDesc: 'A modern digital presence for a creative agency, showcasing its services, brand identity, and portfolio.',
+  result: ' developed the official Mavero Agency website.',
   cta: 'View case study',
 
   // ---- case-study page ----
   role: 'Front-End Developer',
-  team: 'Client Project',
-  platform: 'Web',
+  team: 'Mavero Creative Team',
+  platform: 'Website',
 
-  summary: 'An online learning platform presenting professional art direction courses, creative processes, and educational resources.',
+  summary: 'A complete agency website built to showcase Mavero’s creative services, brand identity, and selected projects.',
 
-  overview: 'I developed a modern educational website for Art of Art Direction, transforming its creative identity into a complete digital learning experience. The website showcases courses, learning sections, instructor information, and educational content through a structured and responsive interface.',
+  overview: 'I developed Mavero Agency’s official website, transforming its creative direction into a modern digital experience. The website presents the agency’s identity, services, and portfolio through a responsive layout and carefully crafted interactions.',
 
   images: [
-    { label: '', src: '/P-3-1.png', colors: ['#d2cbd3', '#b9aebb'] },
-    { label: ' ', src: '/P-3-2.png', colors: ['#b9aebb', '#a396b3'] },
-    { label: ' ', src: '/P-3-3.png', colors: ['#a396b3', '#d2cbd3'] },
-    { label: ' ', src: '/P-3-4.png', colors: ['#d2cbd3', '#dfd8df'] },
 
     { label: '', src: '/P-1-1.webp', colors: ['#cfd8ee', '#e0d9ee'] },
     { label: ' ', src: '/P-1-2.webp', colors: ['#e0d9ee', '#c5d3ee'] },
@@ -111,44 +98,34 @@ export const PROJECTS = [
 
 {
   id: 3,
-  title: ['Mavero', 'Agency'],
-  status: 'shipped',
-  tags: ['product', 'development', 'brand'],
-  area: 'Creative Agency',
+  title: ['Art of', 'Art Direction'],
+  status: 'Shipped',
+  tags: ['product', 'education', 'development'],
+  area: 'Online Learning Platform',
   year: '2026',
-
-  colors: ['#cfd8ee', '#e0d9ee'],
-  cover: '/p-1.png',
-  website: 'https://maveroagency.com',
-
   colors: ['#d2cbd3', '#b9aebb'],
   cover: '/p-3.png',
   mockup: { laptop: '/mockups/3-laptop.webp', phone: '/mockups/3-phone.webp' },
   website: 'https://artofartdirection.com',
 
-
   // ---- home page card ----
-  cardRole: 'Front-End Developer · Agency Website',
-  cardDesc: 'A modern digital presence for a creative agency, showcasing its services, brand identity, and portfolio.',
-  result: ' developed the official Mavero Agency website.',
+  cardRole: 'Front-End Developer · Educational Website',
+  cardDesc: 'An educational platform designed to present creative courses and help designers develop their art direction skills.',
+  result: 'Developed a professional online course website.',
   cta: 'View case study',
 
   // ---- case-study page ----
   role: 'Front-End Developer',
-  team: 'Mavero Creative Team',
-  platform: 'Website',
+  team: 'Client Project',
+  platform: 'Web',
 
-  summary: 'A complete agency website built to showcase Mavero’s creative services, brand identity, and selected projects.',
+  summary: 'An online learning platform presenting professional art direction courses, creative processes, and educational resources.',
 
-  overview: 'I developed Mavero Agency’s official website, transforming its creative direction into a modern digital experience. The website presents the agency’s identity, services, and portfolio through a responsive layout and carefully crafted interactions.',
+  overview: 'I developed a modern educational website for Art of Art Direction, transforming its creative identity into a complete digital learning experience. The website showcases courses, learning sections, instructor information, and educational content through a structured and responsive interface.',
 
   // Project images for the gallery
   images: [
 
-    { label: '', src: '/P-1-1.PNG', colors: ['#cfd8ee', '#e0d9ee'] },
-    { label: ' ', src: '/P-1-2.png', colors: ['#e0d9ee', '#c5d3ee'] },
-    { label: ' ', src: '/P-1-3.png', colors: ['#c5d3ee', '#cfd8ee'] },
-    { label: ' ', src: '/P-1-4.png', colors: ['#cfd8ee', '#d2cbd3'] },
 
     { label: '', src: '/P-3-1.webp', colors: ['#d2cbd3', '#b9aebb'] },
     { label: ' ', src: '/P-3-2.webp', colors: ['#b9aebb', '#a396b3'] },
