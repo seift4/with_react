@@ -51,15 +51,12 @@ export default function AboutPage() {
         {JOBS.map(([when, title, text]) => <TimelineItem key={title} when={when} title={title} text={text} />)}
       </TimelineSection>
 
-      {/* Two endless rows; the text is repeated twice so the loop is seamless */}
-      <div className="skills">
+     <div className="skills">
         <div className="mrow"><span>{SKILLS_ROW_1}</span><span>{SKILLS_ROW_1}</span></div>
         <div className="mrow rev"><span>{SKILLS_ROW_2}</span><span>{SKILLS_ROW_2}</span></div>
       </div>
 
-      <HorizontalGallery label="Recent work">
-        {PROJECT_IMAGES.map(({ src, label }, i) => <PhotoCard key={src} n={String(i + 1).padStart(2, '0')} label={label} src={src} />)}
-      </HorizontalGallery>
+
 
       <NextLink to="#works" title="Work →" />
     </div>
