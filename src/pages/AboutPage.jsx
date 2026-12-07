@@ -13,8 +13,8 @@ const BIO = 'I turn ideas into complete websites, from the first concept to the 
 const STATS = [ // [number, suffix, label]
   [1, '+', 'Years experience'],
   [5, '+', 'Projects shipped'],
-  [100, '%', 'Creativity'],
-  [100, '%', 'Curiosity'],
+  [4, '+', 'WEBSITE CATEGORIES'],
+  [100, '+', 'Creativity'],
 ]
 const JOBS = [
 ['2026 — Present', 'Freelance Web Developer', 'Started my freelance journey, building websites and digital experiences for clients.'],
